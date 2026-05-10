@@ -46,7 +46,7 @@ function createBot(name) {
             const phrase = phrases[Math.floor(Math.random() * phrases.length)];
             bot.chat(phrase);
             console.log(`[CHAT] ${name}: ${phrase}`);
-        }, 5000 + Math.random() * 10000);
+        }, 1000 + Math.random() * 2000);
     });
 
     bot.on('error', (err) => console.log(`${name} Hatası:`, err.message));
